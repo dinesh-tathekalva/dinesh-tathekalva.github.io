@@ -1,638 +1,374 @@
 <!doctype html>
 <html lang="en">
-
-<head>
-    <!-- Required meta tags -->
+  <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f7f6">
+    <meta name="description" content="Dinesh Tathekalva, senior software engineer specializing in frontend development. Explore work in campaign reporting, retail, and logistics.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dinesh Tathekalva | Senior Frontend Engineer">
+    <meta property="og:description" content="Selected frontend engineering work, experience, and resume.">
+    <meta property="og:url" content="https://dinesh-tathekalva.github.io/">
+    <link rel="canonical" href="https://dinesh-tathekalva.github.io/">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="site.js" defer></script>
+    <title>Dinesh Tathekalva | Senior Frontend Engineer</title>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="./index.css">
-
-    <!-- Font awesome Icon -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css"
-        integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-
-    <!-- Title image -->
-    <link rel="icon" href="./saturn.svg" type="image/x-icon">
-
-    <!-- Google Analytics -->
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HK9P8W72EC"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-HK9P8W72EC');
-    </script>
-
-    <!-- TITLE -->
-    <title>Dinesh | Software Engineer</title>
-</head>
-
-<body class="bg-dark" id="body-bg">
-    <!-- Main Container -->
-    <div class="container-sm">
-        <!-- NAV BAR -->
-        <nav id="navbar" class="navbar lead rounded navbar-light bg-light">
-            <ul class="nav">
-                <li class="nav-item active">
-                    <a class="nav-link nav-color" href="#projects">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link nav-color" href="#skills">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link nav-color" href="#work">Worked at</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link nav-color" href="#graduation">Graduation</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link nav-color" href="#contact">Get in touch with me</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link nav-color" href="Dinesh_Tathekalva_Resume.pdf"
-                        target="_blank" data-toggle="modal" data-target="#exampleModal">Resume</a>
-                </li>
-                <!-- Applications built -->
-                <li class="nav-item px-1">
-                    <div class="dropdown mt-1">
-                        <button class="btn btn-outline-secondary dropdown-toggle" type="button" id="dropdownMenuButton"
-                            data-toggle="dropdown" data-placement="top" title="Applications built" aria-haspopup="true"
-                            aria-expanded="false">
-                            Applications
-                        </button>
-                        <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                            <a class="dropdown-item" target='_blank'
-                                href="https://covid19-overview.netlify.app/">COVID-19 Overview</a>
-                            <a class="dropdown-item" target='_blank' href="https://todo-tasks.netlify.app/">Todo
-                                tasks</a>
-                        </div>
-                    </div>
-                </li>
-                <!-- Medium articles -->
-                <li class="nav-item px-2">
-                    <div class="dropdown mt-1">
-                        <button class="btn btn-outline-secondary dropdown-toggle" type="button" id="dropdownMenuButton"
-                            data-toggle="dropdown" data-placement="bottom" title="Published Medium articles"
-                            aria-haspopup="true" aria-expanded="false">
-                            <img src="./medium-brands.svg" width="20" height="30" class="img-fluid" alt="...">
-                        </button>
-                        <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                            <a class="dropdown-item" target='_blank'
-                                href="https://medium.com/@dinesh.space/brief-react-js-8fc2b1a2ae49">Brief React.js
-                                <img src="./React-icon.svg" width="40" height="40"
-                                    class="figure-img img-fluid rounded rotate mt-1 mr-3" alt="...">
-                            </a>
-
-                        </div>
-                    </div>
-                    </a>
-                </li>
-            </ul>
+    <header class="site-header">
+      <div class="container header-inner">
+        <nav class="page-nav" aria-label="Page navigation">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
         </nav>
+        <nav class="header-links" aria-label="Side projects and writing">
+          <details class="header-menu" name="side-links">
+            <summary>Apps</summary>
+            <ul class="menu-panel">
+              <li><a href="https://todo-tasks.netlify.app/">Todo Tasks<span>A small web app for organizing tasks.</span></a></li>
+            </ul>
+          </details>
+          <details class="header-menu" name="side-links">
+            <summary>Articles</summary>
+            <ul class="menu-panel">
+              <li><a href="https://medium.com/@dinesh.space/brief-react-js-8fc2b1a2ae49">Brief React.js<span>An introduction to React on Medium.</span></a></li>
+            </ul>
+          </details>
+        </nav>
+      </div>
+    </header>
 
-
-        <!-- ABOUT ME -->
-        <div data-spy="scroll" data-target="#navbar" data-offset="0">
-            <div class="jumbotron mt-4">
-                <div class="container-sm">
-                    <div class="row">
-                        <div class="col-sm-2">
-                            <img src="./Me.jpg" width="150" height="150" class="img img-fluid rounded  float-left mr-3"
-                                alt="...">
-                        </div>
-                        <div class="col-sm-10">
-                            <h1 class="display-5 font-weight-light">Hi, I'm Dinesh.</h1>
-                            <p class="lead font-weight-light">If you're wondering if I'm the character from the HBO's
-                                comedy series
-                                'Silicon Valley', I'm not. I'm a real person with the name Dinesh Tathekalva. I'm a
-                                Software Engineer,
-                                Frontend Engineer. I build web and mobile applications for financial and tech companies.
-                                I also love and
-                                study astronomy during my free time.
-                                <br />
-                            <h6 class="font-weight-light">Hobbies: Astronomy, Biking, Hiking,
-                                Badminton, Photography, <a class="instagramLink"
-                                    href="https://www.instagram.com/coffee.steams/" target="_blank">Coffee
-                                    enthusiast</a></h6>
-
-                            </p>
-                            <!-- <p class="lead font-weight-normal">
-                                Actively seeking a software engineer full-time position where I can apply my 4+ years of
-                                experience
-                                and a solid understanding of programming
-                            </p> -->
-                        </div>
-                    </div>
-                    <blockquote class=" text-right text-muted ">
-                        <p class="mb-0">"The significant problems we have cannot be solved with the thinking used to
-                            create them"
-                        </p>
-                        <cite class="blockquote-footer" title="Quote">Albert Einstein</cite>
-                    </blockquote>
-                </div>
-            </div>
-
-            <!-- PROJECTS -->
-            <div class="jumbotron">
-                <div class="container">
-                    <h1 class="display-5 font-weight-light" id="projects">Projects</h1>
-                    <div class="row">
-                        <div class="col-sm-4">
-                            <div class="list-group" id="list-tab" role="tablist">
-                                <a class="list-group-item list-group-item-action active" id="list-home-list"
-                                    data-toggle="list" href="#list-dv" role="tab" aria-controls="Fetch">Double
-                                    Verify</a>
-                                <a class="list-group-item list-group-item-action " id="list-home-list"
-                                    data-toggle="list" href="#list-nm" role="tab" aria-controls="Fetch">Neiman
-                                    Marcus</a>
-                                <a class="list-group-item list-group-item-action" id="list-home-list" data-toggle="list"
-                                    href="#list-fetch" role="tab" aria-controls="Fetch">Fetch
-                                    Portal</a>
-                                <!-- <a class="list-group-item list-group-item-action" id="list-home-list" data-toggle="list"
-                                    href="#list-home" role="tab" aria-controls="home">Commercial
-                                    Distribution Finance</a> -->
-                                <a class="list-group-item list-group-item-action" id="list-profile-list"
-                                    data-toggle="list" href="#list-profile" role="tab" aria-controls="profile">Club
-                                    ordering</a>
-                                <a class="list-group-item list-group-item-action" id="list-messages-list"
-                                    data-toggle="list" href="#list-messages" role="tab" aria-controls="messages">Visa
-                                    Travel Predict</a>
-                                <a class="list-group-item list-group-item-action" id="list-settings-list"
-                                    data-toggle="list" href="#list-settings" role="tab"
-                                    aria-controls="settings">Insurance Auto Auction</a>
-                                <a class="list-group-item list-group-item-action" id="list-settings-list"
-                                    data-toggle="list" href="#list-extra" role="tab" aria-controls="settings">Stanford
-                                    Health</a>
-                                <a class="list-group-item list-group-item-action" id="list-settings-list"
-                                    data-toggle="list" href="#list-tcs" role="tab" aria-controls="settings">Credit
-                                    Card Shift</a>
-                            </div>
-                        </div>
-                        <div class="col-sm-8 mt-3">
-                            <div class="tab-content" id="nav-tabContent">
-                                <div class="tab-pane fade show active lead" id="list-dv" role="tabpanel"
-                                    aria-labelledby="list-home-list">At DoubleVerify, I contributed to the development
-                                    of digital media verification tools that help brands ensure their ads are seen by
-                                    real people, in the right context, and in brand-safe environments. My role focused
-                                    on building intuitive, data-rich user interfaces that empowered clients to track,
-                                    analyze, and optimize ad performance at scale.
-
-                                    Key Contributions:
-                                    Advertiser & Publisher Dashboards:
-                                    Collaborated on product teams to enhance dashboards used by advertisers to monitor
-                                    ad effectiveness. Helped design and implement features that gave users clear
-                                    visibility into key metrics like viewability, fraud rates, and brand safety across
-                                    campaigns.
-
-                                    User Experience Enhancements:
-                                    Focused on making the platform more user-friendly by improving navigation flows,
-                                    refining data presentation, and contributing to clean, consistent UI patterns.
-                                    Worked closely with product managers and designers to ensure that changes aligned
-                                    with user goals.
-
-                                    Real-Time Monitoring Tools:
-                                    Contributed to features that allowed clients to receive timely updates on campaign
-                                    performance. These tools gave users confidence to act quickly if issues arose—such
-                                    as ads running on inappropriate content or suspicious traffic behavior.
-
-                                    Client-Focused Solutions:
-                                    Participated in refining product features based on client feedback and business
-                                    priorities. Helped translate complex backend data into clear, actionable visuals and
-                                    insights that supported media buying decisions.
-
-                                    Cross-Functional Collaboration:
-                                    Worked with product, design, and analytics teams to align frontend features with
-                                    business objectives. Ensured that each user-facing change contributed to better
-                                    decision-making and stronger campaign outcomes.
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, Redux, Typescript, HTML5, React-Strap, React-testing-tool,
-                                            Playwright</small>
-                                    </h5>
-                                </div>
-                                <div class="tab-pane fade lead" id="list-nm" role="tabpanel"
-                                    aria-labelledby="list-home-list">Contributed to the design and development of
-                                    intuitive, responsive frontend interfaces that supported key omnichannel
-                                    experiences, ensuring customers enjoyed a consistent and seamless journey across
-                                    desktop and mobile platforms.
-
-                                    Buy Online, Pick Up In Store (BOPIS):
-                                    Developed and optimized the BOPIS flow on the e-commerce site using React and Redux.
-                                    This included:
-
-                                    Store locator components with real-time inventory indicators.
-
-                                    UX flows that dynamically updated available pickup options based on ZIP code or user
-                                    location.
-
-                                    Integration with backend APIs to display estimated pickup times, location hours, and
-                                    order statuses.
-
-                                    Real-Time Inventory Visibility:
-                                    Built frontend components that communicated with APIs to show real-time inventory at
-                                    nearby stores directly on product detail pages (PDP). Ensured smooth UX with loading
-                                    skeletons, error fallback states, and performance-optimized updates using React
-                                    hooks, lazy loading, and code splitting.
-
-
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, Redux, Typescript, HTML5, React-Strap, SCSS,
-                                            Cypress</small>
-                                    </h5>
-                                </div>
-                                <div class="tab-pane fade lead" id="list-fetch" role="tabpanel"
-                                    aria-labelledby="list-home-list">A web-based single-page application(internal) that
-                                    provides various features and functionalities to the warehouse associate and drivers
-                                    to receive, process, and batch the packages while the drivers can deliver the
-                                    packages to the residents. The resident facing web application lets them schedule
-                                    delivery and provides many more options before and after the package is delivered
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, Redux, Typescript, HTML5, React-Strap, SCSS,
-                                            Cypress</small>
-                                    </h5>
-                                </div>
-                                <!-- <div class="tab-pane fade show lead" id="list-home" role="tabpanel"
-                                    aria-labelledby="list-home-list">CDF is a web-based application that provides
-                                    inventory
-                                    financing solutions, services, and intelligence to manufacturers and distributors
-                                    enabling their growth and profitability driving the uninterrupted flows of product.
-                                    The
-                                    application is a bridge between Wells Fargo and many other manufacturers and
-                                    distributors
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, Redux, ES6, HTML5, CSS3</small>
-                                    </h5>
-                                </div> -->
-                                <div class="tab-pane fade lead" id="list-profile" role="tabpanel"
-                                    aria-labelledby="list-profile-list">Club ordering is an internal web and mobile
-                                    application developed for the associates who work at the Samsclub for restocking the
-                                    items that are running out in the club by scanning and placing the orders. The admin
-                                    portal is a web-based application built using React.js
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, React Native, Redux, ES6, HTML5,
-                                            CSS3</small>
-                                    </h5>
-                                </div>
-                                <div class="tab-pane fade lead" id="list-messages" role="tabpanel"
-                                    aria-labelledby="list-messages-list">Visa Travel Predict is a suite of predictive
-                                    machine learning scores related to a cardholder's travel behavior that can help
-                                    banks
-                                    identify the right cardholders for marketing campaigns which is a React.js based
-                                    application. Targeted marketing campaigns could then help improve a cardholder's
-                                    travel
-                                    experience by providing more relevant offers and help increase cross border payments
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, Redux, ES6, D3.js, HTML5, CSS3</small>
-                                    </h5>
-                                </div>
-                                <div class="tab-pane fade lead" id="list-settings" role="tabpanel"
-                                    aria-labelledby="list-settings-list">Insurance Auto Auctions is a car bidding single
-                                    page application. The customer can go through the thousands of used/ totaled cars
-                                    using
-                                    fast and advanced search, bid online, and have them shipped anywhere in the united
-                                    states. The application uses .net in the back-end and React.js in the front-end
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, Redux, ES6, HTML5, CSS3, Bootstrap</small>
-                                    </h5>
-                                </div>
-                                <div class="tab-pane fade lead" id="list-extra" role="tabpanel"
-                                    aria-labelledby="list-settings-list">Stanford Health is an application that can
-                                    process
-                                    the clinical and genome data of the patient within seconds with the power of SAP
-                                    HANA in
-                                    the back-end and React.js in the front-end with Redux for state management. The
-                                    application was built on multidimensional analysis which might be a future SAP
-                                    patent
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">React.js, Redux, JavaScript, HTML5, CSS3, SAP
-                                            HANA</small>
-                                    </h5>
-                                </div>
-                                <div class="tab-pane fade lead" id="list-tcs" role="tabpanel"
-                                    aria-labelledby="list-settings-list">Credit card shift is an internal application
-                                    used by Bank of America to change the segment of the credit card on the customer
-                                    request. The application also handles the international transactions between Bank of
-                                    America and other banks with minimum legs between banks when there is no direct
-                                    contract with Bank of America
-                                    <h5 class="mt-3">
-                                        Technologies used:
-                                        <small class="text-muted">JQuery, HTML, CSS</small>
-                                    </h5>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- SKILLS -->
-            <div class="jumbotron">
-                <div class="container figure-font">
-                    <h1 class="display-5 font-weight-light" id="skills">Skills</h1>
-                    <figure class="figure m-3">
-                        <img src="./HTML5.svg" width="70" height="70" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">HTML 5</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./CSS3.svg" width="50" height="50" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">CSS 3</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./JS.svg" width="60" height="60" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">JavaScript</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./es6.svg" width="60" height="60" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">ECMAscript 6</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./typescript.svg" width="60" height="60" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">Typescript</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./React-icon.svg" width="100" height="100" class="figure-img img-fluid rounded rotate"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">React.js</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Redux.svg" width="70" height="70" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">Redux</figcaption>
-                    </figure>
-
-                    <figure class="figure m-3">
-                        <img src="./Angularjs.svg" width="100" height="100" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">Angular.js</figcaption>
-                    </figure>
-                    <figure class="figure mx-2">
-                        <img src="./redux-saga.svg" width="90" height="70" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">Redux Saga</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Bootstrap_logo.svg" width="60" height="60" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">Bootstrap</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./MaterialUI.svg" width="60" height="60" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">Material-UI</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./cypress.svg" width="60" height="60" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">Cypress</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Git-logo.svg" width="100" height="100" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">Git</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Webpack.svg" width="60" height="60" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">Webpack</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./D3.svg" width="60" height="60" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">D3.js</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Node.svg" width="70" height="70" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">Node.js</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./jira-seeklogo.com.svg" width="60" height="60" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">Jira</figcaption>
-                    </figure>
-                    <figure class="figure m-3 text-center">
-                        <img src="./ResponsiveWebDesign.svg" width="60" height="60" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption">Responsive</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Npm-logo.svg" width="70" height="70" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">npm</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./React-icon.svg" width="100" height="100" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">React Native</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Agile.png" width="60" height="60" class="figure-img img-fluid rounded" alt="...">
-                        <figcaption class="figure-caption text-center">Agile</figcaption>
-                    </figure>
-                    <figure class="figure m-3">
-                        <img src="./Grommet-icon.svg" width="60" height="60" class="figure-img img-fluid rounded"
-                            alt="...">
-                        <figcaption class="figure-caption text-center">grommet</figcaption>
-                    </figure>
-
-                </div>
-            </div>
-
-            <!-- EXPERIENCE/COMPANIES -->
-            <div class="jumbotron">
-                <div class="container">
-                    <h1 class="display-5 font-weight-light" id="work">I worked at</h1>
-                    <div class="row text-center">
-                        <div class="col-sm-2">
-                            <figure class="figure m-3">
-                                <img src="./doubleverify.svg" width="175" height="175"
-                                    class="figure-img img-fluid rounded" alt="DoubleVerify">
-                            </figure>
-                        </div>
-                        <div class="col-sm-2 ">
-                            <figure class="figure mt-1">
-                                <img src="./NeimanMarcus.svg" width="150" height="120"
-                                    class="figure-img img-fluid rounded mt-3" alt="SAP">
-                            </figure>
-                        </div>
-                        <div class="col-sm-2 ">
-                            <figure class="figure mt-1">
-                                <img src="./Fetch.svg" width="70" height="100" class="figure-img img-fluid rounded mt-3"
-                                    alt="SAP">
-                            </figure>
-                        </div>
-
-                        <div class="col-sm-2">
-                            <figure class="figure m-3">
-                                <img src="./Walmart.svg" width="120" height="100"
-                                    class="figure-img img-fluid rounded mt-4" alt="WALMART">
-                            </figure>
-                        </div>
-                        <div class="col-sm-2">
-                            <figure class="figure m-3">
-                                <img src="./Visa.svg" width="120" height="120" class="figure-img img-fluid rounded"
-                                    alt="VISA">
-                            </figure>
-                        </div>
-                        <div class="col-sm-2">
-                            <figure class="figure m-3">
-                                <img src="./IAA.svg" width="80" height="80" class="figure-img img-fluid rounded"
-                                    alt="IAA">
-                            </figure>
-                        </div>
-                        <div class="col-sm-2">
-                            <figure class="figure m-3">
-                                <img src="./SAP.svg" width="100" height="" class="figure-img img-fluid rounded mt-3"
-                                    alt="SAP">
-                            </figure>
-                        </div>
-                        <div class="col-sm-2">
-                            <figure class="figure m-3">
-                                <img src="./TCS.svg" width="110" height="110" class="figure-img img-fluid rounded mt-3"
-                                    alt="SAP">
-                            </figure>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- EDUCATION -->
-            <div class="jumbotron">
-                <div class="container">
-                    <h1 class="display-5 font-weight-light" id="graduation">I graduated</h1>
-                    <div class="row text-center">
-                        <div class="col-sm-6">
-                            <figure class="figure text-center">
-                                <span class="display-5 lead">Masters from</span>
-                                <img src="./SJSU.svg" width="170" height="170" class="figure-img rounded" alt="...">
-                            </figure>
-                        </div>
-                        <div class="col-sm-6">
-                            <figure class="figure text-center">
-                                <span class="display-5 lead">Undergrad from</span>
-                                <img src="./SRM.svg" width="150" height="150" class="figure-img rounded" alt="...">
-                            </figure>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- SOCIAL MEDIA -->
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-5">
-                        <div class="jumbotron">
-                            <div class="container">
-                                <h2 class="font-weight-light" id="contact">Social Media</h2>
-                                <div class="row">
-                                    <div class="col">
-                                        <a href="https://github.com/dinesh-tathekalva" class="social-media"
-                                            target="_blank" title="Dinesh's Github"><i class="fa fa-github"></i>
-                                            Github</a>
-                                    </div>
-                                    <div class="col">
-                                        <a href="https://dev.to/dineshtathekalva" class="social-media" target="_blank"
-                                            title="Dinesh's Dev ">
-                                            <img src="./dev-brands.svg" width="20" height="30"
-                                                class="fab fa-medium img-fluid mb-1" alt="...">
-                                            Dev</a>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col">
-                                        <a href="https://linkedin.com/in/dinesh-re/" class="social-media"
-                                            target="_blank" title="Dinesh's LinkedIn"><i class="fa fa-linkedin"></i>
-                                            LinkedIn</a>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col">
-                                        <a href="https://medium.com/@dinesh.space" class="social-media" target="_blank"
-                                            title="Dinesh's Medium">
-                                            <img src="./medium-brands.svg" width="20" height="30"
-                                                class="fab fa-medium img-fluid mb-1" alt="...">
-                                            Medium</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- CONTACT -->
-                    <div class="col-sm-7">
-                        <div class="jumbotron">
-                            <div class="container">
-                                <h2 class="font-weight-light">Say Hi</h2>
-                                <div class="row">
-                                    <div class="col">
-                                        <p class="lead">If you'd like to say hi or work with me <button type="button"
-                                                class="btn btn-outline-secondary"><a
-                                                    href="mailto:dineshreddy.t3@outlook.com" class="button">Email me
-                                                    <i class="fa fa-envelope"></i> </a></button></p>
-                                    </div>
-                                </div>
-                                <div class="row">
-                                    <div class="col">
-                                        <p class="lead" id="resume">If you'd like to know more about me <button
-                                                type="button" class="btn btn-outline-secondary"><a
-                                                    href="Dinesh_Tathekalva_Resume.pdf"
-                                                    class="button" target="_blank">Resume
-                                                    <i class="fa fa-download"></i> </a>
-                                            </button></p>
-                                    </div>
-                                </div>
-                                <!-- Modal -->
-                                <div class="modal fade" id="exampleModal" tabindex="-1"
-                                    aria-labelledby="exampleModalLabel" aria-hidden="true">
-                                    <div class="modal-dialog modal-lg">
-                                        <div class="modal-content">
-                                            <div class="modal-header">
-                                                <h5 class="modal-title" id="exampleModalLabel">Resume</h5>
-                                                <button type="button" class="close" data-dismiss="modal"
-                                                    aria-label="Close">
-                                                    <span aria-hidden="true">&times;</span>
-                                                </button>
-                                            </div>
-                                            <div class="modal-body">
-                                                <embed src="Dinesh_Tathekalva_Resume.pdf"
-                                                    frameborder="0" width="100%" height="600px">
-                                            </div>
-                                            <div class="modal-footer">
-                                                <button type="button" class="btn btn-secondary"
-                                                    data-dismiss="modal">Close</button>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <main id="main">
+      <section class="container intro" aria-labelledby="hero-title">
+        <h1 id="hero-title">Dinesh Tathekalva</h1>
+        <p class="hero-role">Senior Software Engineer · Frontend</p>
+        <p class="hero-description">I build accessible web and mobile products for complex workflows in ad measurement, retail, and logistics.</p>
+        <p class="availability">11 years of engineering experience. Open to full-time roles.</p>
+        <div class="hero-actions">
+          <a class="resume-link" href="Dinesh_Tathekalva_Resume.pdf" target="_blank" rel="noopener" aria-label="View resume in a new tab">View resume</a>
+          <a href="#contact">Get in touch</a>
         </div>
-    </div>
+      </section>
 
-    <script src="./app.js"></script>
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"
-        integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI"
-        crossorigin="anonymous"></script>
-</body>
+      <section class="container section work-section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title" tabindex="-1">Selected work</h2>
+        </div>
 
+        <div class="project-grid" id="project-list">
+          <article class="project-card" aria-labelledby="doubleverify-title">
+            <p class="project-company">DoubleVerify</p>
+            <div class="project-content">
+              <h3 id="doubleverify-title">Campaign verification</h3>
+              <p>Helped advertisers explore campaign data with interactive dashboards, accessible components, and reliable API integrations.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>React</li><li>TypeScript</li><li>Material UI</li><li>GraphQL</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for campaign verification">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <p>Campaign reporting needed to make measurement data easy to scan and filter.</p>
+                  <ul>
+                    <li>Built KPI cards, charts, and sortable tables, and defined typed API contracts for filtering and pagination.</li>
+                    <li>Added accessible components to the shared Material UI library and profiled data-heavy React views to reduce unnecessary renders.</li>
+                    <li>Tested dashboard filtering and campaign configuration with Cypress and Playwright.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="neiman-title">
+            <p class="project-company">Neiman Marcus Group</p>
+            <div class="project-content">
+              <h3 id="neiman-title">Sales associate tools</h3>
+              <p>Built web and mobile workflows for ordering, catalog sharing, and customer outreach.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>React</li><li>React Native</li><li>GraphQL</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for sales associate tools">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <p>Sales associates used these tools to place orders and communicate with customers.</p>
+                  <ul>
+                    <li>Built catalog sharing and reusable email templates, and integrated GraphQL-backed notifications.</li>
+                    <li>Refactored React views into function components and hooks and contributed to the shared UI library.</li>
+                    <li>Led React Native upgrades, reworked navigation and sign-in, and automated mobile build checks and release packaging.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="fetch-title">
+            <p class="project-company">Fetch Package</p>
+            <div class="project-content">
+              <h3 id="fetch-title">Package delivery</h3>
+              <p>Connected warehouse and driver workflows with package tracking and delivery scheduling for residents.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>React</li><li>TypeScript</li><li>React Native</li><li>Cypress</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for package delivery">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <p>Warehouse staff, drivers, and residents each needed different views of the same delivery process.</p>
+                  <ul>
+                    <li>Built web workflows for package receiving, batching, and driver deliveries.</li>
+                    <li>Developed resident-facing web and mobile screens for incoming packages, delivery windows, and preferences.</li>
+                    <li>Added Cypress coverage for receiving, driver coordination, and resident scheduling.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="club-ordering-title">
+            <p class="project-company">Walmart / Sam’s Club</p>
+            <div class="project-content">
+              <h3 id="club-ordering-title">Club Ordering</h3>
+              <p>Built an admin portal for inventory replenishment that integrated with the React Native app used by club associates.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>React</li><li>Redux</li><li>React Native</li><li>REST APIs</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for Club Ordering">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <ul>
+                    <li>Built inventory search, item lookup, and order tracking for club associates.</li>
+                    <li>Used Redux to keep inventory filters, selected items, and order state consistent across portal screens.</li>
+                    <li>Validated shared Node.js and Express API contracts with backend engineers and QA to check scan-to-order behavior across web and mobile.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="visa-title">
+            <p class="project-company">Visa</p>
+            <div class="project-content">
+              <h3 id="visa-title">Visa Travel Predict</h3>
+              <p>Built a React application that helped banks use cardholder travel propensity scores to plan targeted offers and cross-border campaigns.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>React</li><li>Node.js</li><li>REST APIs</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for Visa Travel Predict">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <ul>
+                    <li>Built planning and audience targeting views with filters and tables for comparing cardholder segments.</li>
+                    <li>Developed Node.js modules that transformed REST API responses into travel scores and audience data for the frontend.</li>
+                    <li>Contributed shared React components and wrote API validation scripts to investigate defects with QA.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="iaa-title">
+            <p class="project-company">Insurance Auto Auctions</p>
+            <div class="project-content">
+              <h3 id="iaa-title">Vehicle search and bidding</h3>
+              <p>Built inventory search, vehicle detail views, and bidding screens for used and salvage vehicle auctions.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>React</li><li>Redux</li><li>.NET REST APIs</li><li>Bootstrap</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for vehicle search and bidding">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <ul>
+                    <li>Added advanced filters, sorting, pagination, and responsive result grids to help buyers find vehicles.</li>
+                    <li>Built screens that presented vehicle images, condition, and specifications alongside auction and bidding controls.</li>
+                    <li>Integrated .NET REST endpoints and used mock responses to test data contracts and error handling.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="sap-title">
+            <p class="project-company">SAP</p>
+            <div class="project-content">
+              <h3 id="sap-title">Stanford Medicine analytics</h3>
+              <p>Built React views backed by SAP HANA for clinicians and researchers to explore patient records and genomic variations.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>React</li><li>Redux</li><li>SAP HANA</li><li>Selenium</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for Stanford Medicine analytics">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <ul>
+                    <li>Added search, filters, and detailed views for comparing genomic results with related clinical records.</li>
+                    <li>Used Redux to coordinate patient selection and data fetching, and tested clinical workflows with Selenium WebDriver.</li>
+                    <li>Built a separate dashboard that visualized building occupancy patterns using heat sensor readings.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="tcs-title">
+            <p class="project-company">Tata Consultancy Services</p>
+            <div class="project-content">
+              <h3 id="tcs-title">Credit Card Shift</h3>
+              <p>Developed internal account servicing workflows for Bank of America to process credit card segment change requests.</p>
+              <ul class="tech-list" aria-label="Technologies">
+                <li>JavaScript</li><li>jQuery</li><li>AJAX</li><li>REST APIs</li>
+              </ul>
+              <details class="case-study">
+                <summary aria-label="Case study for Credit Card Shift">Case study<span class="toggle-mark" aria-hidden="true"></span></summary>
+                <div class="case-body">
+                  <ul>
+                    <li>Built account views and client-side validation for servicing forms.</li>
+                    <li>Connected browser workflows to Java REST services and processed JSON and XML responses.</li>
+                    <li>Added loading feedback and error handling for account servicing requests.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+        <nav class="work-pagination" id="work-pagination" aria-label="Selected work pages" hidden>
+          <p id="work-page-status" role="status"></p>
+          <div class="page-buttons" id="work-page-buttons"></div>
+        </nav>
+      </section>
+
+      <section class="experience-band" id="experience" aria-labelledby="experience-title">
+        <div class="container section experience-layout">
+          <div class="experience-intro">
+            <h2 id="experience-title">Experience</h2>
+            <a class="text-link" href="Dinesh_Tathekalva_Resume.pdf" target="_blank" rel="noopener" aria-label="View full resume in a new tab">View full resume</a>
+          </div>
+          <ol class="experience-list">
+            <li>
+              <div class="experience-date"><time datetime="2023-01">Jan 2023</time> – <time datetime="2025-05">May 2025</time></div>
+              <div class="experience-body">
+                <h3>DoubleVerify</h3>
+                <p class="job-title">Senior Software Engineer II</p>
+                <p>Campaign reporting, shared design-system components, and AI agents for pull request reviews and unit test suggestions.</p>
+              </div>
+            </li>
+            <li>
+              <div class="experience-date"><time datetime="2022-04">Apr 2022</time> – <time datetime="2022-12">Dec 2022</time></div>
+              <div class="experience-body">
+                <h3>Neiman Marcus Group</h3>
+                <p class="job-title">Senior Software Engineer</p>
+                <p>Sales associate ordering and outreach tools, GraphQL notifications, and a React Native modernization.</p>
+              </div>
+            </li>
+            <li>
+              <div class="experience-date"><time datetime="2020-10">Oct 2020</time> – <time datetime="2022-04">Apr 2022</time></div>
+              <div class="experience-body">
+                <h3>Fetch Package</h3>
+                <p class="job-title">Software Engineer</p>
+                <p>Warehouse receiving, driver deliveries, and resident scheduling across web and mobile.</p>
+              </div>
+            </li>
+            <li>
+              <div class="experience-date"><time datetime="2019-12">Dec 2019</time> – <time datetime="2020-10">Oct 2020</time></div>
+              <div class="experience-body">
+                <h3>Walmart / Sam’s Club</h3>
+                <p class="job-title">Software Engineer · Contract</p>
+                <p>Club Ordering admin portal, inventory search, order tracking, and integration with the React Native companion app.</p>
+              </div>
+            </li>
+            <li>
+              <div class="experience-date"><time datetime="2019-01">Jan 2019</time> – <time datetime="2019-12">Dec 2019</time></div>
+              <div class="experience-body">
+                <h3>Visa</h3>
+                <p class="job-title">Software Engineer · Contract</p>
+                <p>Visa Travel Predict interfaces for campaign planning, audience targeting, and travel propensity insights.</p>
+              </div>
+            </li>
+            <li>
+              <div class="experience-date"><time datetime="2017-12">Dec 2017</time> – <time datetime="2018-12">Dec 2018</time></div>
+              <div class="experience-body">
+                <h3>Insurance Auto Auctions</h3>
+                <p class="job-title">Software Engineer · Contract</p>
+                <p>React inventory search, vehicle details, and online bidding integrated with .NET APIs.</p>
+              </div>
+            </li>
+            <li>
+              <div class="experience-date"><time datetime="2015-08">Aug 2015</time> – <time datetime="2017-10">Oct 2017</time></div>
+              <div class="experience-body">
+                <h3>SAP</h3>
+                <p class="job-title">Software Engineer</p>
+                <p>React and SAP HANA views for clinical and genomic analysis at Stanford Medicine.</p>
+              </div>
+            </li>
+            <li>
+              <div class="experience-date"><time datetime="2011-07">Jul 2011</time> – <time datetime="2012-12">Dec 2012</time></div>
+              <div class="experience-body">
+                <h3>Tata Consultancy Services</h3>
+                <p class="job-title">Web Developer</p>
+                <p>Bank of America’s Credit Card Shift workflows for account servicing.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="container section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <h2 id="skills-title">Technical skills</h2>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-group">
+            <h3>Frontend and mobile</h3>
+            <ul class="skill-list">
+              <li>React</li><li>TypeScript</li><li>JavaScript</li><li>React Native</li><li>Redux</li><li>React Context API</li><li>TanStack Query</li><li>HTML 5</li><li>CSS 3</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>UI and accessibility</h3>
+            <ul class="skill-list">
+              <li>Material UI</li><li>Tailwind CSS</li><li>Sass</li><li>Figma</li><li>Storybook</li><li>WCAG / ARIA</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>APIs, testing, and delivery</h3>
+            <ul class="skill-list">
+              <li>REST</li><li>GraphQL</li><li>Node.js</li><li>Express.js</li><li>Jest</li><li>React Testing Library</li><li>Cypress</li><li>Playwright</li><li>GitHub Actions</li><li>Jenkins</li>
+            </ul>
+          </div>
+        </div>
+
+        <section class="education" aria-labelledby="education-title">
+          <h2 id="education-title">Education</h2>
+          <dl class="background-list">
+            <div>
+              <dt>San José State University <time datetime="2015">2015</time></dt>
+              <dd>Master’s in Software Engineering</dd>
+            </div>
+            <div>
+              <dt>SRM University <time datetime="2011">2011</time></dt>
+              <dd>Bachelor of Technology in Computer Science and Engineering</dd>
+            </div>
+          </dl>
+        </section>
+      </section>
+
+      <section class="container section contact-band" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Get in touch</h2>
+        <a class="contact-email" id="contact-email" href="mailto:dinesh.tathekalva@outlook.com">dinesh.tathekalva@outlook.com</a>
+        <div class="contact-actions">
+          <a href="https://www.linkedin.com/in/dineshrt/">LinkedIn</a>
+          <a href="https://github.com/dinesh-tathekalva">GitHub</a>
+          <button type="button" id="copy-email" hidden>Copy email</button>
+        </div>
+        <span class="copy-status" id="copy-status" role="status"></span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
 </html>
